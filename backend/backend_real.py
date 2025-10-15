@@ -51,7 +51,8 @@ if not os.getenv("GOOGLE_API_KEY"):
 genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 # Create a GenerativeModel instance for text generation
-model = genai.GenerativeModel('gemini-2.0-flash-lite')
+# Using gemini-2.0-flash-exp (GPT-5 mini equivalent) for all clients
+model = genai.GenerativeModel('gemini-2.0-flash-exp')
 
 from typing import Annotated
 import operator
